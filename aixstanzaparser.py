@@ -13,7 +13,7 @@ class AIXStanzaParser(ConfigParser):
         try:
             # Grab parameters unique to AIXStanzaParser
             self._sectionBegin = kwargs.pop("sectionBegin", "")
-            self._sectionEnd = kwargs.pop("sectionBegin", ":")
+            self._sectionEnd = kwargs.pop("sectionEnd", ":")
             self._keyValuePrefix = kwargs.pop("keyValuePrefix", "\t")
 
             # If delimiters is specified, use it, otherwise fill in with the
